@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: flowstudio-backend
+  jackson:
+    serialization:
+      indent-output: false
+  datasource:
+    url: jdbc:h2:mem:flowstudio;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+
+flowstudio:
+  graphs-dir: ${user.dir}/graphs
+
+logging:
+  level:
+    root: INFO
+    com.flowstudio: DEBUG

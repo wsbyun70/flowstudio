@@ -1,0 +1,17 @@
+{
+  "id": "demo-log",
+  "name": "Hello Log",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "n1",
+      "type": "util.log",
+      "position": { "x": 100, "y": 100 },
+      "properties": {
+        "level": "INFO",
+        "template": "Hello FlowStudio — deploy triggered the LogNode!"
+      }
+    }
+  ],
+  "edges": []
+}

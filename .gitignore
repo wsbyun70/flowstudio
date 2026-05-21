@@ -1,0 +1,31 @@
+# Build outputs
+build/
+target/
+out/
+bin/
+classes/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / runtime
+*.log
+graphs/
+!flowstudio-backend/src/main/resources/graphs/
+
+# Maven/Gradle wrappers (Phase 1 — 추가 안 함)
+
+# Node (Phase 4)
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
